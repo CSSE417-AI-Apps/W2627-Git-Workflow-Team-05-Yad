@@ -35,13 +35,17 @@ Reviewers: Hollin Glaze (rhit-glazedh), Ervin Perkowski (ervinperkowski)
 
 
 ## Our Podcasts
-We do not have a full list right now, but here are all the ones that we have and their podcast count.
-1. Crypto 101 (over 1000 episodes)
-2. Cybersecurity Today (105 episodes
-3. My Favorite Theorem (96 episodes)
-4. Security Cryptography Whatever (69 episodes)
-5. Signals and Threads (34 episodes)
-6. Quant Speak (27 episodes)
+We do not have a full list right now, but here are the ones we have, with their episode counts
+and whether the podcast's RSS feed publishes VTT transcripts (checked Dec 2026).
+
+| # | Podcast | Episodes | VTT in feed |
+|---|---|---|---|
+| 1 | Crypto 101 | 1,017 | Partly (214 episodes, since July 2025) |
+| 2 | Cybersecurity Today | 106 | Not checked yet |
+| 3 | My Favorite Theorem | 96 | Not checked yet |
+| 4 | Security Cryptography Whatever | 69 | Yes (68 of 69) |
+| 5 | Signals and Threads | 34 | No |
+| 6 | Quant Speak | 27 | Not checked yet |
 
 ## Claude's help
 JP Vestjens:
